@@ -7,7 +7,7 @@
 ```
 data/                # train.csv, test.csv, sample_submission.csv
 notebooks/
-  01_eda_baselines.ipynb   # your existing baseline (KNN/LogReg)
+  01_eda_baselines.ipynb   # existing baseline (KNN/LogReg)
   02_cnn_model.ipynb       # compact Keras CNN + submission
   03_error_analysis.ipynb  # confusion matrix & misclassifications
 src/
@@ -15,7 +15,7 @@ src/
   train_cnn.py
 submissions/
   submission_baseline.csv  # baseline CSV (copy of sample for now)
-  submission_cnn_v1.csv    # CNN CSV (placeholder until you run 02)
+  submission_cnn_v1.csv    # CNN CSV (placeholder until running 02)
 models/                     # saved .keras models (created when training)
 ```
 > Note: this package is designed to run both locally and on Kaggle Notebooks.
